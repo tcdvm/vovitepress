@@ -1,0 +1,27 @@
+/* .vitepress/theme/custom.css */
+:root {
+  --vp-c-brand-1: #646cff;
+  --vp-c-brand-2: #747bff;
+  /* --vp-c-brand-1: #006c00;
+  --vp-c-brand-2: #007b00; */
+}
+
+/* First-level unordered list */
+main ul > li {
+  list-style-type: disc;
+}
+
+/* Second-level */
+main ul > li > ul > li {
+  list-style-type: circle;
+}
+
+/* Third-level */
+main ul ul ul > li {
+  list-style-type: "- ";
+}
+
+/* Fourth-level */
+main ul ul ul ul > li {
+  list-style-type: square;
+}

@@ -5,17 +5,17 @@ layout: home
 hero:
   name: "VetOphtho.org"
   text: "Veterinary Ophthalmology Notes"
-  tagline: My great project tagline
+  tagline: "Brought to you by the University of Tennessee, Knoxville 🐶"
   actions:
     - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
+      text: Small Animal Ophthalmology Notes
+      link: /small-animal
     - theme: alt
-      text: API Examples
+      text: UT Clinics
       link: /api-examples
 
 features:
-  - title: Feature A
+  - title: Human-made
     details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
   - title: Feature B
     details: Lorem ipsum dolor sit amet, consectetur adipiscing elit

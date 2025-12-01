@@ -1,5 +1,6 @@
-Anterior Uveal Anatomy and Physiology
-=====================================
+# Anterior Uvea
+
+## Anterior Uveal Anatomy and Physiology
 
 -   Anterior uvea is comprised of the iris and ciliary body which are
     extremely vascular
@@ -25,11 +26,9 @@ Anterior Uveal Anatomy and Physiology
     loop back through the parasympathetic pathway to cause the pupil to
     constrict.
 
-Congenital abnormalities
-========================
+## Congenital abnormalities
 
-Persistent pupillary membranes
-------------------------------
+### Persistent pupillary membranes
 
 Definition  
 Strand(s) of tissue that extend from the iris collarette to the lens,

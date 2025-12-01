@@ -1,19 +1,33 @@
-# Cornea
-blah blah
-## Corneal Anatomy
-### 3 General Layers
+# Cornea --- Basics
 
-1.  The outside layer is non-keratinized squamous **epithelium**, which is 5--7 layers. Epithelial turnover is every 7 days. The epithelium has a basement membrane that is basically insignificant clinically and histologically in veterinary medicine. This epithelial layer accounts for ~5% of the cornea’s thickness and is divided into 3 layers:
+At the end of this section you should be able to at least:
+- [ ] Describe the normal anatomy/physiology of the cornea (layers) and associated features
+- [ ] Describe how the cornea maintains its clarity and obtains its nutrients
 
-    1.  Basal cells --- deepest layer, single cell thickness, attached to basement membrane via hemidesmosomes. Only epithelial layer to undergo mitosis.
+## Anatomy
 
-    2.  Wing cells --- middle transitional layer between basal cells and squamous cells. It is 2--3 cells thick in dogs.
+### Layers of the Cornea
 
-    3.  Squamous cells --- anterior layer, 2--3 cells thick in dog, microplicae and microvilli on surface help stabilize tear film, tight junctions between squamous cells limit permeability.
+<!-- TODO Diagram of a cornea -->
 
-2.  The **stroma** makes up 90% of the corneal thickness. It is primarily collagen and GAGs and has low cellularity. The collagen in lamellae span the corneal diameter. The stroma can take months to rebuild when damaged. The collagen is formed from keratocytes (modified fibroblasts).
+1.  The outside layer is non-keratinized squamous ***epithelium***, which is 5--7 layers. Epithelial turnover is every 7 days. The epithelium has a basement membrane that is basically insignificant clinically and histologically in veterinary medicine. This epithelial layer accounts for ~5% of the cornea’s thickness and is divided into 3 layers:
 
-3.  The **endothelium** and its basement membrane (Descemet’s membrane) make up the inside layer. Proliferative potential is very low. The endothelium is a single layer of hexagonal cells that are important in maintaining state of relative dehydration of cornea via active pumps.
+    a)  Squamous cells --- anterior layer, 2--3 cells thick in dog, microplicae and microvilli on surface help stabilize tear film, tight junctions between squamous cells limit permeability.
+
+    b)  Wing cells --- middle transitional layer between basal cells and squamous cells. It is 2--3 cells thick in dogs.
+
+    c)  Basal cells --- deepest layer, single cell thickness, attached to basement membrane via hemidesmosomes. Only epithelial layer to undergo mitosis.
+
+
+2.  The ***stroma*** makes up 90% of the corneal thickness. It is primarily collagen and glycosamine glycans (GAGs) and has low cellularity. The collagen in lamellae span the corneal diameter. The stroma can take months to rebuild when damaged. The collagen is formed from keratocytes (modified fibroblasts).
+
+3. ***Descemet's membrane*** is the acellular basement membrane of the endothelium (described below). It thickens with age and is usually the last layer reached before a corneal rupture. The endothelium is generally considered too thin to be clinically relevant when assessing corneal ulceration depth.
+
+4.  The ***endothelium*** and its basement membrane (Descemet’s membrane) make up the inside layer. The endothelium is a single layer of hexagonal cells that are important in maintaining state of relative dehydration of cornea via active pumps. In almost all species, the regenerative capacity of the corneal endothelium is very limited. 
+
+::: tip
+There's a lot of layers here - note that the epithelial layer has its own sublayers, not to be confused with the overall more clinically important layers of epithelium, stroma, Descemet's, and endothelium.
+:::
 
 ### Thickness
 
@@ -23,16 +37,16 @@ blah blah
 ### Limbus
 
 - The area where the edge of the cornea meets the conjunctiva and sclera. When blood vessels invade the cornea, they begin from the limbus.
-- A good area to closely examine for early corneal change
+- **A good area to closely examine for early corneal change**
 
 ### Corneal innervation
 
-- Sensation is via the ophthalmic division of the trigeminal nerve.
-- Superficial injury is often more painful than deep as the pain receptors are superficial.
-- Brachycephalics have fewer nerve branches than dolichocephalics and mesocephalics.
-- Interestingly, this sensory innervation also provides factors necessary for corneal health (e.g., a neuropeptide called Substance P), and poor or disrupted innervation can lead to a syndrome called neurotrophic keratitis.
+- Sensation is via the ophthalmic division of the trigeminal nerve
+- Superficial injury is often more painful than deep as the pain receptors are superficial
+- Brachycephalics have fewer nerve branches than dolichocephalics and mesocephalics
+- Interestingly, this sensory innervation also provides factors necessary for corneal health (e.g., a neuropeptide called Substance P), and poor or disrupted innervation can lead to a rare syndrome called neurotrophic keratitis
 
-## Corneal Physiology
+## Physiology
 
 ### Functions of the Cornea
 
@@ -60,10 +74,12 @@ Being avascular, corneal nutrition comes from two major sources:
 
 ### Response to disease
 
+<!-- INSERT pictures of each -->
+
 - Edema
 
   - White/blue opacity of the cornea; when dense can have a cobblestone appearance
-  - Occurs with damage to endothelium or loss of epithelium -- glaucoma, ulceration, anterior uveitis, endothelial dystrophy, lensl uxation.
+  - Occurs with damage to endothelium or loss of epithelium -- glaucoma, ulceration, anterior uveitis, endothelial dystrophy, lens luxation.
   - With corneal ulceration, the corneal edema is present because the missing epithelium cannot keep tears out, so they enter the stroma in the area of the ulcer causing a mild, faint, and focal edema.
   - Whenever you see dense, widespread corneal edema, it is usually due to endothelial disease.
 
@@ -75,8 +91,7 @@ Being avascular, corneal nutrition comes from two major sources:
 - Fibrosis/Scar formation
 
   - Also a white opacity (may be hard to distinguish from edema) of the cornea
-  - Caused by abnormal arrangement of collagen fibers, often decreases with time, topical corticosteroids may lead to
-    faster scar resolution.
+  - Caused by abnormal arrangement of collagen fibers, often decreases with time, topical corticosteroids may lead to faster scar resolution.
   - Recall that one reasons for corneal clarity is regular periodicity of the stromal collagen fibers. When collagen is secreted in the repair of a corneal stromal defect, the new collagen is laid down haphazardly and does not attain this regular periodicity. The result is an opacity.
 
 - Pigmentation/Melanosis
@@ -92,10 +107,10 @@ Being avascular, corneal nutrition comes from two major sources:
     When the cornea is injured or inflamed, the metabolic needs change. The cornea then recruits vessels from an arcade of limbal vessels to meet these changing metabolic needs.
   - Superficial vessels develop in response to superficial keratitis, and deeper vessels develop in response to either deep corneal disease or intraocular diseases such as uveitis and glaucoma.
   - Superficial vessels are usually solitary vessels that branch dichotomously and often extend far into the cornea.
-  - Deep vessels form more of a “brush border,” with multiple short straight vessels densely packed together; these vessels
-    usually don’t make it to the center of the cornea.
+  - Deep vessels form more of a “brush border,” with multiple short straight vessels densely packed together; these vessels usually don’t make it to the center of the cornea.
   - As the keratitis resolves, the cornea’s need for a blood supply diminishes. The endothelial channel that had formed within the cornea then collapses, but the “track” that it laid down remains, and appears as a translucent line within the cornea. These are referred to as ghost vessels.
-    ::: tip Guaging chronicity of corneal disease
+
+    ::: tip Gauging chronicity of corneal disease
     Given there's a specific time frame for vessel ingrowth --- it's therefore possible to guage the chronicity of corneal disease if vessels are noted --- 7 days + 1 day/mm of vessels.
 
     This estimation doesn't work for more chronic corneal disease or for periodic disease as the architecture (ghost vessels) can re-fill with blood --- but their presence indicates recent re-activation or continuation of a chronic problem.
@@ -104,18 +119,16 @@ Being avascular, corneal nutrition comes from two major sources:
 - Secondary uveitis
   - Results from an axonal nerve reflex in the trigeminal nerve and is referred to as axon reflex uveitis.
   - The axon reflex mechanism causes signs of anterior uveitis including: protein and cellular leakage from uveal blood vessels (aqueous flare), ciliary spasm (resulting in pain) and pupillary miosis.
-  - Topical treatment for secondary uveitis (e.g. topical steroids or NSAIDs) should **not** be done in cases of corneal ulceration as their use may slow or complicate re-epithelialization. Topical atropine for discomfort or dilation can be used or systemic anti-inflammatories if the uveitis is significant.
+  - Topical treatment for secondary uveitis (e.g. topical steroids or NSAIDs) should ***not*** be done in cases of corneal ulceration as their use may slow or complicate re-epithelialization. Topical atropine for discomfort or dilation can be used or systemic anti-inflammatories if the uveitis is significant.
 
 ### Mechanisms of corneal healing
 
 - Epithelial defects (e.g. superficial ulcers)
 
-  - When corneal epithelial cells sense a loss of “contact inhibition,” the basal epithelial cells will slide across
-    the bare corneal stroma.
-  - Fibronectin is laid down on the stromal surface, and fibronectin receptors on the basal aspect of the basal
-    epithelial cells attach to these receptors, then “ratchet” across the stroma using actin and myosin filaments.
+  - When corneal epithelial cells sense a loss of “contact inhibition,” the basal epithelial cells ([recall corneal anatomy](#corneal-anatomy)) will slide across the bare corneal stroma.
+  - Fibronectin is laid down on the stromal surface, and fibronectin receptors on the basal aspect of the basal epithelial cells attach to these receptors, then “ratchet” across the stroma using actin and myosin filaments.
   - Once the stroma is covered, the epithelial cells undergo mitosis to thicken back to the normal 7-8 cell thickness.
-  - An entire cornea can reepithelialize in 4-7 days --- the presence of an ulcer for longer than a week requires re-evaluation for a persistent underlying cause.
+  - An entire cornea can reepithelialize in 4-7 days --- ***the presence of an ulcer for longer than a week requires re-evaluation for a persistent underlying cause***.
 
 - Stromal defects/ulcers
   - **Avascular healing**:
@@ -128,9 +141,13 @@ Being avascular, corneal nutrition comes from two major sources:
     - Cellular infiltrate is greater. Vessels invade the stroma and granulation tissue is created.
     - The scar is denser than with avascular healing. Eventually the vessels collapse and become ghost vessels.
 
-## Corneal Ulceration
+# Corneal Ulceration
 
-A lesion of the cornea that is a result of the loss of corneal epithelium +/- stroma.
+At the end of this section you should be able to at least:
+- [ ] List etiologies for (persistent) corneal ulceration 
+- [ ] Assess, diagnose, and come up with a treatment plan for ulcers of varying depths and types
+
+## Corneal Ulceration - Diagnosis & Etiologies
 
 In cases of corneal ulceration, you need to assess the ulcer for 4 things:
 
@@ -155,109 +172,122 @@ Associated clinical signs:
 
 * Corneal edema and corneal vascularization as [described above](#response-to-disease).
 
-### Diagnostics:
+### Diagnostics
 
 - Fluorescein stain:
   - The diagnostic modality of choice --- fluorescein is a hydrophilic water soluble dye taken up by the stroma.
-  - The corneal epithelium & Descemet’s membrane are lipophilic and hydrophobic thus preventing transcellular passage of fluorescein) and contains very robust interepithelial tight junctions (preventing paracellular passage of fluorescein).
+  - The corneal epithelium & Descemet’s membrane are lipophilic and hydrophobic thus preventing transcellular passage of fluorescein and contains very robust interepithelial tight junctions (preventing paracellular passage of fluorescein).
   - Fluorescein applied to the cornea will simply run off the surface and not adhere. When the epithelium is denuded, the underlying hydrophilic stroma is exposed. The ulcer will appear green which is accentuated with a cobalt blue filter.
-  - When using the strip, moisten the end and either drip the solution on the cornea or touch the wet tip to the conjunctiva and rinse with saline.
+  - When using the strip, moisten the end (with a drop of eye wash or proparacaine) and either drip the solution on the cornea or touch the wet tip to the conjunctiva and rinse with saline.
 
-### Causes of corneal ulcers
+### Etiologic Causes of Corneal Ulceration
 
-1.  Trauma
-2.  Eyelash abnormalities --- distichia, ectopica cilia
-3.  Eyelid abnormalities --- entropion, eyelid tumors
-4.  Foreign bodies
-5.  Dry eye
-6.  Indolent ulcers
-7.  Trauma
+1.  [Eyelash abnormalities --- distichia, ectopica cilia](#eyelash-abnormalities)
+2.  [Eyelid abnormalities --- entropion, eyelid tumors](#eyelid-abnormalities)
+3.  [Foreign bodies](#foreign-body)
+4.  [Keratoconjunctivitis sicca](#keratoconjunctivitis-sicca)
+5.  [Indolent ulcers](#indolent-ulcers)
+6.  [Trauma](#trauma)
 
-    - History of exposure to other pets, flora, alkali, shampoo, mace, shape of ulcer.
-    - Treatment
-      - Prevent infection: Use a broad spectrum antibiotic such as triple antibiotic TID-QID
-      - Treat pain due to ciliary spasm: Use atropine to effect usually BID-QID
+####  Eyelash abnormalities
 
-8.  Eyelash abnormalities
+- Distichia:
 
-    - Distichia:
+  - Cilia originating from near the tarsal gland, emanating from tarsal gland opening on eyelid margin.
+  - These do not always cause an ulcer but may prevent one from healing.
+  - Some distichia are present without causing disease and are especially common in cockers, dachshunds and poodles.
+  - Treatment
+    - Freeze with a double freeze thaw cycle with liquid nitrogen or nitrous oxide.
+    - Other less recommended therapies are electroepilation and excision.
+    - The distichia can be pulled as a temporary solution to help determine significance. 
+    - For any treatment, more may grow or the treated ones may come back.
+    - All distichia do not need need to be treated as many are asymptomatic.
 
-      - Cilia originating from near the tarsal gland, emanating from tarsal gland opening on eyelid margin.
-      - These do not always cause an ulcer but may prevent one from healing.
-      - Some distichia are present without causing disease. Especially common in cockers, dachshunds and poodles.
-      - Treatment
-        - Freeze with a double freeze thaw cycle with liquid nitrogen or nitrous oxide.
-        - Other less recommended therapies are electroepilation and excision. -
-        - The distichia can be pulled as a temporary solution to help determine significance. More may grow or the treated
-          ones may come back.
-        - All distichia do not need need to be treated as many are asymptomatic.
+- Ectopic cilia:
 
-    - Ectopic cilia:
+  - Cilia originating from tarsal gland that emanates from the ***palpebral conjunctiva*** (inside the eyelid).
+  - May not occur until middle age although most seem to be younger
+  - These can be difficult to see --> with magnification look about 4 mm in from eyelid margin. They are usually at 12 o’clock on the upper lid and may be camouflaged by pigment.
+  - Treatment
+    - Excise cilia en bloc from conjunctiva with or without freezing. 
+    - Warn owners that more may grow and look closely for more ectopic cilia when
+      the animal is anesthetized.
 
-      - Cilia originating from tarsal gland that emanates from the palpebral conjunctiva.
-      - May not occur until middle age.
-      - These can be difficult to see --> with magnification look about 4 mm in from eyelid margin. They are usually at 12 o’clock on the upper lid and may be camouflaged by pigment.
-      - Treatment
-        - Excise cilia en bloc from conjunctiva. Warn owners that more may grow. Look closely for more ectopic cilia when
-          the animal is anesthetized.
+#### Eyelid abnormalities
 
-    - Entropion:
+- Entropion
 
-      - Turning in of eyelid margin that results in hairs rubbing the cornea.
-      - Entropion can be conformational, spastic, involutional, or cicatricial; this must be determined during the examination.
-        - Conformational is due to a disproportionate size of orbit and globe position. Seen most commonly in Shar peis, rottweilers, Chows, bulldogs. These do **not** correct with topical anesthesia.
-        - Spastic entropion occurs secondary to ocular pain such as that from an ulcer. The pain causes the dog to retract the globe thereby allowing the eyelids to roll in. **This does correct with topical anesthesia.**
-        - Cicatricial entropion occurs when chronically spastic tissue scars rolled in or secondary to scar formation from trauma.
-        - Involutional is an acquired conformational entropion that occurs secondary to loss of orbital tissue.
-      - Puppy entropion occurs in Shar Pei puppies. This is not treated surgically; rather 2-3 temporary tacking vertical
-        mattress sutures are placed to roll out the lid.
+  - Turning in of eyelid margin that results in hairs rubbing the cornea.
+  - Entropion can be conformational, spastic, involutional, or cicatricial; this must be determined during the examination.
+    - Conformational is due to a disproportionate size of orbit and globe position. Seen most commonly in Shar peis, rottweilers, Chows, bulldogs. These do **not** correct with topical anesthesia.
+    - Spastic entropion occurs secondary to ocular pain such as that from an ulcer. The pain causes the dog to retract the globe thereby allowing the eyelids to roll in. **This does correct with topical anesthesia.**
+    - Cicatricial entropion occurs when chronically spastic tissue scars rolled in or secondary to scar formation from trauma.
+    - Involutional is an acquired conformational entropion that occurs secondary to loss of orbital tissue.
+    - Puppy entropion occurs in Shar Pei puppies. This is not treated surgically; rather 2-3 temporary tacking vertical mattress sutures are placed to evert the lids 
 
-        - Use 4-0 or 5-0 vicryl and let it fall out on its own. If you can get these sutures to stay in for 2-3 weeks, the lids will often remain in a more normal position meaning that permanent (i.e., Hotz-Celsus) correction won’t be needed.
-        - A pragmatic problem to appreciate in these cases is that due to the abnormal subdermal tissue in Shar Peis the sutures often tear out before they’ve been in long enough (often in a few days). The only recommendation if this happens is to replace them…​just be sure to warn your owners that it could happen when you put in the first set of sutures so they’re not surprised!
+      - Use 4-0 or 5-0 vicryl and let it fall out on its own. If you can get these sutures to stay in for 2-3 weeks, the lids will often remain in a more normal position meaning that permanent (i.e., Hotz-Celsus) correction won’t be needed.
+      - A pragmatic problem to appreciate in these cases is that due to the abnormal subdermal tissue in Shar Peis the sutures often tear out before they’ve been in long enough (often in a few days). The only recommendation if this happens is to replace them…​just be sure to warn your owners that it could happen when you put in the first set of sutures so they’re not surprised!
 
-      - Ophthalmic examination including STT and fluorescein must be done. The eyes must be examined with and without topical anesthetic.
+  - Ophthalmic examination including STT and fluorescein must be done. The eyes must be examined with and without topical anesthetic.
 
-      - Treatment of Entropion
+  - Treatment of Entropion
 
-        - Conformational, involutional, or cicatricial:
-          - Modified Holz Celsus. This procedure can be applied to any area of the eyelid - lateral, middle, upper, lower,
-            complete. Treat any secondary ulcers medically or surgically as indicated. When suturing the crescent we use 5-0 or 6-0 vicryl as the tags are soft if they contact the cornea.
-        - Spastic entropion:
-          - Treat the primary cause, +/- tacking , contact lens, third eyelid flaps.
-        - Collagen injection:
-          - A newer technique is to inject collagen into the eyelid - this is handy for short-term cases of entropion such as puppy entropion or for cases where the animal is too infirm to undergo general anesthesia.
-          - The injection will last approximately 1 year before it is naturally dissolved with the body's collagenases
+    - Conformational, involutional, or cicatricial:
+      - Modified Holz Celsus. This procedure can be applied to any area of the eyelid - lateral, middle, upper, lower,
+        complete. Treat any secondary ulcers medically or surgically as indicated. When suturing the crescent we use 5-0 or 6-0 vicryl as the tags are soft if they contact the cornea.
+    - Spastic entropion:
+      - Treat the primary cause, +/- tacking , contact lens, third eyelid flaps.
+    - Collagen injection:
+      - A newer technique is to inject collagen into the eyelid - this is handy for short-term cases of entropion such as puppy entropion or for cases where the animal is too infirm to undergo general anesthesia.
+      - The injection will last approximately 1 year before it is naturally dissolved with the body's collagenases
 
-9.  Eyelid mass: Tumors and infections of the eyelid margin can rub the cornea leading to ulceration (rarely) or can result in trauma that prevents ulcerations from healing.
+- Eyelid masses
 
-    - Treatment:
-      - Debulking alone often leads to recurrence of the mass within a year or less
-      - Can perform surgical removal (wedge-resection) or debulking with cryotherapy
-      - [See eyelid section for more detail](../eyelids/eyelids.html#eyelid-masses)
+  - Tumors and infections of the eyelid margin can rub the cornea leading to ulceration (rarely) or can result in trauma that prevents ulcerations from healing.
 
-10. Foreign body: May present as a bump on the cornea if the foreign body is embedded, or it may become lodged behind the third eyelid or within the conjunctival tissue.
+  - Treatment:
+    - Debulking alone often leads to recurrence of the mass within a year or less
+    - Can perform surgical removal (wedge-resection) or debulking with cryotherapy
+    - [See eyelid section for more detail](../eyelids/eyelids.html#eyelid-masses)
 
-    - Treatment
-      - Usually can remove the foreign body with just topical anesthesia and very fine forceps. Also hydropulsion can work well (snap off the needle from a 25 ga or smaller needle and then flush vigorously). Occasionally will need to cut over the foreign body to retrieve it.
+#### Foreign body
 
-11. Keratoconjunctivitis sicca: A disease resulting in keratitis and conjunctivitis caused by a lack of aqueous tear production.
+- May present as a bump on the cornea if the foreign body is embedded, or it may become lodged behind the third eyelid or within the conjunctival tissue.
 
-    - Diagnostics
-      - Schirmer tear test, often have large amounts of mucopurulent exudate
-    - Treatment
-      - Lacrimomimetics (cyclosporine, tacrolimus) with artificial tears
-      - Some of the immunomodulatory agents (e.g. cyclosporine/tacrolimus) might reduce the immune response which could complicate healing if infection is present.
-      - [See KCS section for more detail](../kcs/kcs.html#treatment)
+- Treatment
+  - Usually can remove the foreign body with just topical anesthesia and very fine forceps. Also hydropulsion can work well (snap off the needle from a 25 ga or smaller needle and then flush vigorously). Occasionally will need to cut over the foreign body to retrieve it.
 
-12. Indolent ulcers – [see below](#indolent-ulcers)
+#### Keratoconjunctivitis sicca
 
-## Superficial Ulcers
+- A disease resulting in keratitis and conjunctivitis caused by a lack of aqueous tear production.
+
+- Diagnostics
+  - Schirmer tear test, often have large amounts of mucopurulent exudate
+- Treatment
+  - Lacrimomimetics (cyclosporine, tacrolimus) with artificial tears
+  - Some of the immunomodulatory agents (e.g. cyclosporine/tacrolimus) might reduce the immune response which could complicate healing if infection is present.
+  - [See KCS section for more detail](../kcs/kcs.html#treatment)
+
+#### Indolent ulcers – [see below](#indolent-ulcers)
+
+#### Trauma
+
+- Diagnosis
+  - History of exposure to other pets, flora, alkali, shampoo, mace, 
+  - Shape of ulcer - "linear" with a claw, large and geographic for chemical
+- Treatment
+  - Prevent infection: Use a broad spectrum antibiotic such as triple antibiotic TID-QID
+  - Treat pain due to ciliary spasm: Use atropine to effect usually BID-QID
+
+## Corneal Ulceration - Types and Classification
+
+### Superficial Ulcers
 
 - A relatively flat corneal surface will be seen and the ulcer may not be visible without fluorescein stain.
 - Signs are blepharospasm, epiphora, discharge, evidence of pain, and conjunctival hyperemia.
 - After any predisposing factors are eliminated, these ulcers are generally treated with triple antibiotic and atropine.
 
-## Stromal ulcers
+### Stromal ulcers
 
 - Any ulcer that invades the stroma results in a divot that makes the corneal surface uneven.
 - Simply an ulcer that’s extended beyond the epithelium into the stroma.
@@ -266,26 +296,26 @@ Associated clinical signs:
   progressing; others are a continuation of the inciting cause.
 - Treatment of this ulcer is dependent on infection, “melting” and predisposing cause.
 
-## Descemetocele
+### Descemetocele
 
 - A very deep ulcer that extends all the way through the stroma to Descemet’s membrane.
 - Characteristically the walls of the descemetocoele take up stain and the floor of the ulcer does not.
 - Surgery should be done as perforation is a big risk
 
-## Perforation/Iris Prolapse
+### Perforation/Iris Prolapse
 
 - Occurs with trauma or worsening of a deep ulcer to the point of a hole developing in the cornea.
 - Within minutes of perforation, the hole hopefully becomes plugged with fibrin or iris.
 - Fluorescein stain may show aqueous leakage. Look for collapsed anterior chamber, fibrin plug, miotic pupil, hypopyon. These should always be cultured!
 
-## Facet
+### Facet
 
 - A “divot” in the corneal stroma that has an intact overlying epithelium.
 - It takes some time for the keratocytes to secrete enough collagen to completely fill the stomal defect.
 - If re- epithelialization occurs prior to complete filling, then a facet will be present.
 - On occasion, especially in older dogs, the defect may never completely fill in, leaving a chronic facet. This is almost never a problem...it’s only a concern if the facet is so deep that the cornea is significantly thinned and weakened.
 
-## Melting ulcers (Collagenolytic)
+### Melting ulcers (Collagenolytic)
 
 - Etiology: Melting ulcers are stromal ulcers complicated by the release of proteases and collagenases called matrix metalloproteinases (MMPs) that cause rapid progressive stromal dissolution.
 - Matrix metalloproteinases are a family of enzymes that have proteolytic activity.
@@ -295,7 +325,7 @@ Associated clinical signs:
   malacic.
 - Melting portions of the cornea that takes up stain is grayish and generally extends beyond (in front of the surrounding epithelium) because it is so edematous. If it sloughs it may leave a descemetocele.
 
-### Where do MMPs come from?
+#### Where do MMPs come from?
 
 1.  The cornea itself. MMPs are normally present in the cornea and serve the function of cleaning up necrotic debris in cases of stromal ulceration. Occasionally these enzymes go beserk for no apparent reason and don’t stop when they’re done cleaning...they continue right on through normal, healthy corneal stroma. This overactive expression of corneal MMPs seems more common in eyes of brachycephalics. We do know that one cause of stimulation of otherwise latent MMPs is administration of topical corticosteroids. This is but one reason that steroids are STRICTLY CONTRAINDICATED in cases of corneal ulceration.
 
@@ -303,7 +333,7 @@ Associated clinical signs:
 
 3.  Microorganisms. A large variety of bacterial and fungal organisms are capable of secreting MMPs. Enzymatic digestion of the cornea is favorable to their survival. As for bacteria Pseudomonas and β hemolytic Streptococcus are the best MMP secretors. For this reason, all melting ulcers should be scraped for cytology and samples submitted for bacterial culture and sensitivity. Fungal ulcers are rare in small animals.
 
-## Deep ulcers
+### Deep ulcers
 
 Stromal ulcers, descemetoceles, perforations and melting ulcers
 
@@ -339,7 +369,7 @@ Prognosis is dependent upon history, duration, presence of infection.
 
 2.  Enucleation – when all else fails and there is no hope for vision.
 
-## Indolent ulcers
+### Indolent ulcers
 
 - Also known as Spontaneous Chronic Corneal Epithelial Defect – SCCED
 - A chronic SUPERFICIAL non-healing ulcer with loose edge of epithelium.
@@ -385,6 +415,11 @@ Lacerations are caused by trauma. Depth determines treatment regimen.
 
 - Medical treatment: treat as if corneal ulcer. Watch for signs of infection
 - Surgical treatment: close primarily with sutures
+
+# Nonulcerative Keratitis
+
+At the end of this section you should be able to at least:
+- [ ] Come up with a list of differentials for various color changes noted in the cornea
 
 ## Pigmentary Keratitis
 
