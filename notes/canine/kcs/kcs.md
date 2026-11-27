@@ -37,7 +37,7 @@ A deficiency in tear production of the severity that the health of the eye is co
     -   “Gray Zone”: 10-14 mm/min
     -   Subnormal: 0-10 mm/min
     -   If the tear production is in the gray zone then go by the clinical signs or recheck in a couple of weeks.
--   Qualitative tear film deficiency can cause signs similar to qualitative tear film deficiency but occurs when there is either too little lipid or mucous ([see more below](/kcs/kcs.html#qualitative-kcs))
+-   Qualitative tear film deficiency can cause signs similar to qualitative tear film deficiency but occurs when there is either too little lipid or mucous ([see more below](#qualitative-kcs))
 
 ### Differential Etiologies
 
@@ -232,7 +232,7 @@ A differential diagnosis whenever chronic keratoconjunctivitis is noted in an an
 Absence or deficiency of these components will lead to premature "breakup" of the tear film that causes similar signs as lack of the aqueous component.
 
 ## Neurogenic KCS
-A special mention should be made with a specific type of KCS - neurogenic KCS (#6 in [the above list](/kcs/kcs.html#differential-etiologies)). Neurogenic KCS deserves a special mention because it doesn't tend to act like "normal" immune-mediated KCS. The parasympathetic fiber pathway to the lacrimal gland is rather complicated and jumps around various nerves before making its way to the gland. With respect to neurogenic KCS, two facts with regards to parasympathetic innervation/nerve fibers should be kept in mind:
+A special mention should be made with a specific type of KCS - neurogenic KCS (#6 in [the above list](#differential-etiologies)). Neurogenic KCS deserves a special mention because it doesn't tend to act like "normal" immune-mediated KCS. The parasympathetic fiber pathway to the lacrimal gland is rather complicated and jumps around various nerves before making its way to the gland. With respect to neurogenic KCS, two facts with regards to parasympathetic innervation/nerve fibers should be kept in mind:
 
 1. The fibers travels through or near the middle ear. 
 2. The fibers branch off to the nasal gland before reaching the lacrimal gland. Prior to the branching the innervation is common to both glands.

@@ -1,12 +1,12 @@
 # Recent updates
 ## 05/2022
-- Updated the [conjunctiva/third eyelid section](conjunctiva/conjunctiva.html)! Lots of pictures, descriptions of procedures (esp cherry eye). Doesn't have as much information as I think is possible but just trying to get through each section as best I can and then maybe go back with additional pictures/techniques/videos/peer-reviewed information. Next one is a biggie - ***cornea***. Obviously that will be fairly involved and probably the one with the most information as it's probably the most commonly dealt with part of the eye in clinical practice. Hopefully will get it done before the end of the year!
+- Updated the [conjunctiva/third eyelid section](canine/conjunctiva/conjunctiva.html)! Lots of pictures, descriptions of procedures (esp cherry eye). Doesn't have as much information as I think is possible but just trying to get through each section as best I can and then maybe go back with additional pictures/techniques/videos/peer-reviewed information. Next one is a biggie - ***cornea***. Obviously that will be fairly involved and probably the one with the most information as it's probably the most commonly dealt with part of the eye in clinical practice. Hopefully will get it done before the end of the year!
 
 ## 11/2021
 - Long overdue update! Been working on the KCS chapter. Added some text, images, etc. KCS is a really common thing to encounter in practice and so it's one of the more important topics to master in veterinary ophthalmology. Hopefully there will be some useful information here. Any comments or corrections (minor grammar things, spelling, whatever) welcome (tchendvm @ gmail . com)
 
 ## 04/2021
-- New additions to the [Poetry Page](artcorner/poetry.html) of the Art Corner!! Thank you to Dr. Godwin for the lovely contribution inspired by [ectropion](eyelids/eyelids.html#ectropion). Also added some graphics to the poetry. Still open for submissions! Email tchendvm@gmail.com. Stay stafe.
+- New additions to the [Poetry Page](artcorner/poetry.html) of the Art Corner!! Thank you to Dr. Godwin for the lovely contribution inspired by [ectropion](canine/eyelids/eyelids.html#ectropion). Also added some graphics to the poetry. Still open for submissions! Email tchendvm@gmail.com. Stay stafe.
 
 ## 03/2021
 - A year since the pandemic started. Time flies! Hope everyone is staying healthy and getting vaccinated!
@@ -37,8 +37,8 @@
 - Happy New Year!
 - Still working on this thing (slow but sure)
 - Added "Lab handouts" in Clinics per Dr. Cherry's request
-- Added **a lot** more content to [Orbit](orbit/orbit.html) - it was originally in kind of an "outline" form and I want it to be more like "text" form. There's some outlines for treatment but a lot more explanatory material which I personally find more easier to read. I'd like to continue the same edits to the other parts here in the future (eyelids, cornea, etc.).
- - Included "footnotes" and "references" to [Orbit](orbit/orbit.html) - yay evidence-based medicine!
+- Added **a lot** more content to [Orbit](canine/orbit/orbit.html) - it was originally in kind of an "outline" form and I want it to be more like "text" form. There's some outlines for treatment but a lot more explanatory material which I personally find more easier to read. I'd like to continue the same edits to the other parts here in the future (eyelids, cornea, etc.).
+ - Included "footnotes" and "references" to [Orbit](canine/orbit/orbit.html) - yay evidence-based medicine!
 - New feature - "Details" where you can click on the arrow head for more information if you're curious (see example below):
 ::: details Click me!
 Hello! See here for "gee whiz" information or extra desired info that is not included in the main body or text.
@@ -66,7 +66,7 @@ Hello! See here for "gee whiz" information or extra desired info that is not inc
 - Search works again! Hooray :tada:
 - Made some minor stylistic changes
 - Reorganized - put "clinical" links in group on the sidebar
-- Reformatted & edited [Orbit](orbit/orbit.html), [Eyelids](eyelids/eyelids.html)
+- Reformatted & edited [Orbit](canine/orbit/orbit.html), [Eyelids](canine/eyelids/eyelids.html)
 
 ## 10/2019
 
@@ -75,11 +75,11 @@ Hello! See here for "gee whiz" information or extra desired info that is not inc
 
 ## 6/2019
 
-- Reformatted & edited [Conjunctiva](conjunctiva/conjunctiva.html)
+- Reformatted & edited [Conjunctiva](canine/conjunctiva/conjunctiva.html)
 
 ## 5/2019
 
-- Reformatted & edited [Cornea](cornea/cornea.html)
+- Reformatted & edited [Cornea](canine/cornea/cornea.html)
 - Added [Ophthalmic exam video](clinics/ophthalmicexam.html)
 
 ::: tip Questions or concerns? Something is broken?
