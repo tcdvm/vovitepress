@@ -1,0 +1,7 @@
+[build]
+  command = "npm run docs:build"
+  publish = ".vitepress/dist"
+
+[build.environment]
+  # vite 8 (used by vitepress 2) needs Node ^20.19 or >=22.12
+  NODE_VERSION = "22"
