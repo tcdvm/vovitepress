@@ -219,7 +219,7 @@ Treatment
           - 1/3 of the eyelid margin can safely be removed without decreasing function. 
           - If &gt;1/3 of the margin needs to be removed, then blepharoplastic procedures need to be done. 
           - For small tumors a wedge resection or pentagonal excision is done. 
-          - The details of how to perform a wedge resection can be found in the [“Surgical Techniques” notes](/clinical/surgical_techniques.html#lid-tumor-removal) as well as in texts. Accurate closure of the margin with the figure-8 suture is of utmost importance to prevent postoperative corneal irritation and/or ulceration.
+          - The details of how to perform a wedge resection can be found in the [“Surgical Techniques” notes](/clinical/surgery/surgical_techniques.html#lid-tumor-removal) as well as in texts. Accurate closure of the margin with the figure-8 suture is of utmost importance to prevent postoperative corneal irritation and/or ulceration.
 
 ***Chalazion***
 <img class="plain-fig" src="/eyelids/media/images/Chalazion.png" alt="Upper Eyelid Chalazion" style="width:100%">

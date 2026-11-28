@@ -1,23 +1,38 @@
 # Recent updates
+
+Updates are periodic and sporadic but hopefully consistently performed over the long run.
+
+## 11/2026
+
+Big update! No major changes to content however - just a migration to different software platform that will make updating the site a little easier, also some style changes to the site (e.g. "On This Page" for table of contents). If something is missing or broken please email me (tchendvm@gmail.com). Looking forward to doing more with this site. Up next:
+
+**Clinical Guides and Tools:**
+- [ ] Surgical techniques
+- [ ] Approach to the Red Eye
+- [ ] Ocular Emergency Flowchart/Guide
+
+**Canine > Cornea:**
+- [ ] Images and other media
+
 ## 05/2022
-- Updated the [conjunctiva/third eyelid section](canine/conjunctiva/conjunctiva.html)! Lots of pictures, descriptions of procedures (esp cherry eye). Doesn't have as much information as I think is possible but just trying to get through each section as best I can and then maybe go back with additional pictures/techniques/videos/peer-reviewed information. Next one is a biggie - ***cornea***. Obviously that will be fairly involved and probably the one with the most information as it's probably the most commonly dealt with part of the eye in clinical practice. Hopefully will get it done before the end of the year!
+Updated the [conjunctiva/third eyelid section](canine/conjunctiva/conjunctiva.html)! Lots of pictures, descriptions of procedures (esp cherry eye). Doesn't have as much information as I think is possible but just trying to get through each section as best I can and then maybe go back with additional pictures/techniques/videos/peer-reviewed information. Next one is a biggie - ***cornea***. Obviously that will be fairly involved and probably the one with the most information as it's probably the most commonly dealt with part of the eye in clinical practice. Hopefully will get it done before the end of the year!
 
 ## 11/2021
-- Long overdue update! Been working on the KCS chapter. Added some text, images, etc. KCS is a really common thing to encounter in practice and so it's one of the more important topics to master in veterinary ophthalmology. Hopefully there will be some useful information here. Any comments or corrections (minor grammar things, spelling, whatever) welcome (tchendvm @ gmail . com)
+Long overdue update! Been working on the KCS chapter. Added some text, images, etc. KCS is a really common thing to encounter in practice and so it's one of the more important topics to master in veterinary ophthalmology. Hopefully there will be some useful information here. Any comments or corrections (minor grammar things, spelling, whatever) welcome (tchendvm @ gmail . com)
 
 ## 04/2021
-- New additions to the [Poetry Page](artcorner/poetry.html) of the Art Corner!! Thank you to Dr. Godwin for the lovely contribution inspired by [ectropion](canine/eyelids/eyelids.html#ectropion). Also added some graphics to the poetry. Still open for submissions! Email tchendvm@gmail.com. Stay stafe.
+New additions to the [Poetry Page](artcorner/poetry.html) of the Art Corner!! Thank you to Dr. Godwin for the lovely contribution inspired by [ectropion](canine/eyelids/eyelids.html#ectropion). Also added some graphics to the poetry. Still open for submissions! Email tchendvm@gmail.com. Stay stafe.
 
 ## 03/2021
-- A year since the pandemic started. Time flies! Hope everyone is staying healthy and getting vaccinated!
-- Edited Eyelids some more, including a neat interface that allows for "revealing" an image with questions and answers. See below for an example of that:
+A year since the pandemic started. Time flies! Hope everyone is staying healthy and getting vaccinated!
+Edited Eyelids some more, including a neat interface that allows for "revealing" an image with questions and answers. See below for an example of that:
 
 <TwentyTwenty
   before="/eyelids/media/images/EyelidAgenesisRight.png"
   after="/eyelids/media/images/EyelidAgenesisLeft.png"
   offset="0.05"/>
 
-- Added an "Art Corner" after a first submission by Dr. Trevor Arnold - check out his haiku, also added a place ophtho memes because why not? The Art Corner is open for submissions! Please email Dr. Chen at tchendvm@gmail.com to submit your work. Peer review is limited and you can put it on your CV/resume!
+Added an "Art Corner" after a first submission by Dr. Trevor Arnold - check out his haiku, also added a place ophtho memes because why not? The Art Corner is open for submissions! Please email Dr. Chen at tchendvm@gmail.com to submit your work. Peer review is limited and you can put it on your CV/resume!
 <img class="plain-fig" src="/artcorner/media/images/spongememeglaucoma.png" alt="Primary glaucoma illustrated with SpongeBob buffness" style="width:50%">
 
 ## 01/2020
@@ -48,7 +63,6 @@ Hello! See here for "gee whiz" information or extra desired info that is not inc
   <img src="/cat.jpg" alt="Example Picture" style="width:100%">
 		<figcaption>
 		<b>Cats are better than dogs (Hover your mouse over this image for details)</b>
-		<p>
     Because of the following important reasons:
 			<ul>
 			<li>They are quieter</li>	
@@ -56,7 +70,6 @@ Hello! See here for "gee whiz" information or extra desired info that is not inc
 			<li>They don't have to be taken outside to do their "business" :hankey: </li>	
 			<li>Their eyes are prettier</li>	
 			</ul> 
-		</p>
 	</figcaption>
 </figure>
 - That's it! More content and changes to follow. If there are any suggestions, comments, or concerns, please feel free to reach out to me (tchendvm@gmail.com). Thanks for visiting!
@@ -75,12 +88,12 @@ Hello! See here for "gee whiz" information or extra desired info that is not inc
 
 ## 6/2019
 
-- Reformatted & edited [Conjunctiva](canine/conjunctiva/conjunctiva.html)
+Reformatted & edited [Conjunctiva](canine/conjunctiva/conjunctiva.html)
 
 ## 5/2019
 
 - Reformatted & edited [Cornea](canine/cornea/cornea.html)
-- Added [Ophthalmic exam video](clinics/ophthalmicexam.html)
+- Added [Ophthalmic exam video](fundamentals/ophthoexam/ophtho_exam)
 
 ::: tip Questions or concerns? Something is broken?
 Love ophthalmology and want to share a poem you wrote about it?

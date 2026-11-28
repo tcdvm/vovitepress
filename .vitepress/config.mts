@@ -1,6 +1,5 @@
 import { defineConfig } from 'vitepress'
 import taskLists from 'markdown-it-task-lists'
-import footnote from 'markdown-it-footnote'
 import smartArrows from 'markdown-it-smartarrows'
 
 // https://vitepress.dev/reference/site-config
@@ -21,12 +20,12 @@ export default defineConfig({
   markdown:{
     typographer: true,
     config(md) {
-      md.use(taskLists, {
-        // optional: makes checkboxes non-clickable (good for static notes)
-        enabled: true
-      })
-      md.use(footnote)
+      // md.use(taskLists, {
+      //   // optional: makes checkboxes non-clickable (good for static notes)
+      //   enabled: true
+      // })
       md.use(smartArrows)
+      // footnotes are built into vitepress; this just adds a heading above them
       md.renderer.rules.footnote_block_open = () =>
         '<h4 class="mt-3">References/Footnotes</h4>\n' +
         '<section class="footnotes">\n' +
@@ -56,7 +55,7 @@ export default defineConfig({
         items: [
           { text: 'Medication List Generator', link: 'https://drugs.vetophtho.org' },
           { text: 'Ophtho Medication Grid', link: 'https://medgrid.vetophtho.org' },
-          { text: 'Surgical Techniques Lab', link: 'surgical_techniques' },
+          { text: 'Ophthalmic Surgery', link: 'surgery/surgical_techniques' },
           { text: 'The Red Eye', link: '/theredeye/theredeye' },
         ]
       },

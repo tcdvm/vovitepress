@@ -27,8 +27,14 @@ main ul ul ul ul > li {
   list-style-type: square;
 }
 
+:root {
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: -webkit-linear-gradient(120deg, #bd34fe, #41d1ff);
+}
+
 /* ---- Ported from vuepress_old/styles ---- */
 
+/*
 :root {
   --vp-font-family-base: 'Montserrat', -apple-system, sans-serif;
 }
@@ -55,7 +61,7 @@ main ul ul ul ul > li {
 .vp-doc h4 {
   font-weight: 600;
 }
-
+*/
 /* figures (figure.styl) */
 .vp-doc img {
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
@@ -70,6 +76,14 @@ main ul ul ul ul > li {
   position: relative;
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
   display: flex;
+}
+
+.vp-doc figure img {
+  margin: 0px;
+}
+
+.vp-doc img {
+  margin: 0px;
 }
 
 .vp-doc figure figcaption {

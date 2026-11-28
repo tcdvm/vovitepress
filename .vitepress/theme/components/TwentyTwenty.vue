@@ -201,15 +201,15 @@ export default {
   height: 0;
 }
 .twentytwenty-container .twentytwenty-arrow-right {
-  bottom: 10px;
-  left: 23px;
+  bottom: 14px;
+  left: 19px;
   border-top: 10px solid transparent;
   border-bottom: 10px solid transparent;
   border-left: 10px solid white;
 }
 .twentytwenty-container .twentytwenty-arrow-left {
-  top: 10px;
-  left: 7px;
+  top: 6px;
+  left: 3px;
   border-top: 10px solid transparent;
   border-bottom: 10px solid transparent;
   border-right: 10px solid white;

@@ -72,11 +72,11 @@ The first goal of medical management is to re-establish normal tear production. 
 
     Cyclosporine comes in a variety of strenghts and flavors. See below for more details:
 
-    Optimmune 0.2% - The "OG" cyclosporine. The only "commercial" product with a tradename (Optimmune). Is a 0.2% strength based in petrolatum oil/ointment. Any other concentration of cyclosporine or formulation will need to be obtained from a [compounding pharmacy](/clinics/compounding_pharmacies.html).
+    Optimmune 0.2% - The "OG" cyclosporine. The only "commercial" product with a tradename (Optimmune). Is a 0.2% strength based in petrolatum oil/ointment. Any other concentration of cyclosporine or formulation will need to be obtained from a [compounding pharmacy](/clinical/compounding_pharmacies.html).
 
     Cyclosporine 1-2% - to increase the strength/concentration of the cyclosporine you can get it reformulated as high as 2% (10x the amount as Optimmune). Is more better? Yeah probably. The author will go to 1-2% cyclosporine if the STT is moderate to severe (e.g. STT < 10 mm/min). Classically, 1-2% cyclosporine will be compounded in an oil of which there are many flavors - corn, coconut, MCT. Ultimately the vehicle is often inconsequential but oil-based suspensions may be irritating. Owners will report sudden squinting and redness shortly after applying. The author will usually warn people this may occur and consider switching to a more aqueous-based solution as that may be better tolerated. 
 
-2. Tacrolimus - the "newer" alternative to cyclosporine. Mechanism of action is similar to the cyclosporine but the target molecules are technically different. Still results in IL-2 decreases which interferes with cell mediated immunity. Can be found in many different formulations although the author will err toward the 0.03% aqueous suspension because the oils can get messy. Again - obtained through [compounding pharmacies](/clinics/compounding_pharmacies.html).
+2. Tacrolimus - the "newer" alternative to cyclosporine. Mechanism of action is similar to the cyclosporine but the target molecules are technically different. Still results in IL-2 decreases which interferes with cell mediated immunity. Can be found in many different formulations although the author will err toward the 0.03% aqueous suspension because the oils can get messy. Again - obtained through [compounding pharmacies](/clinical/compounding_pharmacies.html).
 
 ::: tip
 A study of cyclosporine vs tacrolimus showed that neither was consistently superior in terms of efficacy to the other but that one would occassionally work better than the other idiosyncratically. ^[An investigation comparing the efficacy of topical ocular application of tacrolimus and cyclosporine in dogs. Hendrix DV, Adkins EA, Ward DA, Stuffle J, Skorobohach B., Vet Med Int. 2011;2011:487592. doi: 10.4061/2011/487592.]
@@ -145,7 +145,7 @@ Rx:
 
 Recheck: 1 month (can take a few weeks to kick in)
 
-Comments: The very low STT and significant corneal neovascularization is enough proof that KCS is in full swing. In severe cases (STT << 10 mm/min), would recommend using the higher concentration cyclosporine (e.g. 1-2%) or tacrolimus on a slightly more aggressive treatment frequency (BID-TID). Both these medications have to be compounded so will typically need to be ordered from a [compounding pharmacy](/clinics/compounding_pharmacies.html#compounding-pharmacies) unless you stock it.
+Comments: The very low STT and significant corneal neovascularization is enough proof that KCS is in full swing. In severe cases (STT << 10 mm/min), would recommend using the higher concentration cyclosporine (e.g. 1-2%) or tacrolimus on a slightly more aggressive treatment frequency (BID-TID). Both these medications have to be compounded so will typically need to be ordered from a [compounding pharmacy](/clinical/compounding_pharmacies.html#compounding-pharmacies) unless you stock it.
 
 In a Westie which is yet another a breed known for KCS, would continue medications forever. If STT goes to normal, then can discontinue artificial tears perhaps. Document improvement and continue rechecks of STT 1-2 times per year long-term. Can drop dosing if STT > 15 mm/min or if epiphora is noted but usually not terribly likely if STT starts out very low.
 
@@ -170,7 +170,7 @@ Rx:
 
 Recheck: 1 month (can take a few weeks to kick in)
 
-Comments: The very low STT and significant corneal neovascularization is enough proof that KCS is in full swing. In severe cases (STT << 10 mm/min), would recommend using the higher concentration cyclosporine (e.g. 1-2%) or tacrolimus on a slightly more aggressive treatment frequency (BID-TID). Both these medications have to be compounded so will typically need to be ordered from a [compounding pharmacy](/clinics/compounding_pharmacies.html#compounding-pharmacies) unless you stock it.
+Comments: The very low STT and significant corneal neovascularization is enough proof that KCS is in full swing. In severe cases (STT << 10 mm/min), would recommend using the higher concentration cyclosporine (e.g. 1-2%) or tacrolimus on a slightly more aggressive treatment frequency (BID-TID). Both these medications have to be compounded so will typically need to be ordered from a [compounding pharmacy](/clinical/compounding_pharmacies.html#compounding-pharmacies) unless you stock it.
 
 In a Cocker Spaniel, which is yet another breed known for KCS (see a pattern here?), would continue medications forever. If STT goes to normal, then can discontinue artificial tears perhaps. Document improvement and continue rechecks of STT 1-2 times per year long-term. Can drop dosing if STT > 15 mm/min or if epiphora is noted but usually not terribly likely if STT starts out very low.
 

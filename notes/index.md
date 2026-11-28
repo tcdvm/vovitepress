@@ -4,12 +4,12 @@ layout: home
 
 hero:
   name: "VetOphtho.org"
-  text: "Veterinary Ophthalmology Resources"
-  tagline: "Brought to you by the University of Tennessee, Knoxville 🐶"
+  text: "A Guide to Veterinary Ophthalmology"
+  tagline: "University of Tennessee, Knoxville 🐶"
   actions:
     - theme: brand
       text: Take a look 👀
-      link: /getstarted
+      link: /updates
     # - theme: alt
     #   text: UT Clinics
     #   link: /api-examples

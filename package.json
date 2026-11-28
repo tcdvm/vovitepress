@@ -1,8 +1,6 @@
 {
   "devDependencies": {
-    "markdown-it-footnote": "^4.0.0",
     "markdown-it-smartarrows": "^1.0.1",
-    "markdown-it-task-lists": "^2.1.1",
     "vitepress": "^2.0.0-alpha.21"
   },
   "scripts": {

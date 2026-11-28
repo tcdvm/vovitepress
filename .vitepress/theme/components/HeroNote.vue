@@ -1,6 +1,6 @@
 <!-- Text shown beside the hero buttons on the home page -->
 <template>
-  <div class="hero-note">Free because you're loved ❤️</div>
+  <div class="hero-note">No sign-up. No subscription. Free because you're loved ❤️</div>
 </template>
 
 <style>
