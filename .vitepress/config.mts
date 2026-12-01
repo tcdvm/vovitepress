@@ -45,7 +45,13 @@ export default defineConfig({
     outline: [2, 3],
 
     search: {
-      provider: 'local'
+      provider: 'algolia',
+      options: {
+        // search-only key: safe to publish, it can only query the index
+        appId: 'YFN6AW2VTF',
+        apiKey: 'b75f54db27218b5405aebd558244d6ac',
+        indexName: 'vetophtho'
+      }
     },
 
     nav: [
